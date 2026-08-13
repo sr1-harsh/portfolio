@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alex Rivera — Developer Portfolio</title>
+<meta name="description" content="Software developer portfolio — projects, skills, education and contact.">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ ANIMATED BACKGROUND GRID ============ -->
+<div class="bg-grid" aria-hidden="true"></div>
+
+<!-- ============ EDITOR TAB NAV ============ -->
+<header class="tabbar" id="tabbar">
+  <div class="tabbar-inner">
+    <div class="tab-brand">
+      <span class="brand-icon">&lt;/&gt;</span>
+      <span class="brand-name">alex<span class="accent">.dev</span></span>
+    </div>
+
+    <nav class="tabs" id="tabs">
+      <a href="#profile" class="tab active" data-tab="index.html">index.html</a>
+      <a href="#about" class="tab" data-tab="about.tsx">about.tsx</a>
+      <a href="#skills" class="tab" data-tab="skills.json">skills.json</a>
+      <a href="#projects" class="tab" data-tab="projects.md">projects.md</a>
+      <a href="#education" class="tab" data-tab="education.yml">education.yml</a>
+      <a href="#certifications" class="tab" data-tab="certs.log">certs.log</a>
+      <a href="#contact" class="tab" data-tab="contact.sh">contact.sh</a>
+    </nav>
+
+    <div class="tab-actions">
+      <button id="themeToggle" class="icon-btn" aria-label="Toggle light and dark mode" title="Toggle theme">
+        <svg id="iconSun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg id="iconMoon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open navigation menu" aria-expanded="false">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- mobile dropdown -->
+  <nav class="tabs-mobile" id="tabsMobile">
+    <a href="#profile" data-tab="index.html">index.html</a>
+    <a href="#about" data-tab="about.tsx">about.tsx</a>
+    <a href="#skills" data-tab="skills.json">skills.json</a>
+    <a href="#projects" data-tab="projects.md">projects.md</a>
+    <a href="#education" data-tab="education.yml">education.yml</a>
+    <a href="#certifications" data-tab="certs.log">certs.log</a>
+    <a href="#contact" data-tab="contact.sh">contact.sh</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- ============ PROFILE / HERO ============ -->
+  <section id="profile" class="section hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">// welcome to my terminal</p>
+        <div class="terminal-window" id="terminal">
+          <div class="terminal-titlebar">
+            <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+            <span class="terminal-title">zsh — alex@portfolio</span>
+          </div>
+          <div class="terminal-body" id="terminalBody">
+            <div class="line"><span class="prompt">alex@dev</span><span class="path">~</span><span class="chev">$</span> <span id="typedLine"></span><span class="cursor" id="cursor">▌</span></div>
+            <div class="terminal-output" id="terminalOutput"></div>
+          </div>
+        </div>
+
+        <h1 class="hero-title">
+          Alex Rivera
+        </h1>
+        <p class="hero-role">Full-Stack Developer &amp; Final-Year CS Student</p>
+        <p class="hero-desc">I build fast, accessible web applications and enjoy turning
+          messy problems into clean, working software. Currently looking for
+          internship / new-grad opportunities.</p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="resume.pdf" class="btn btn-ghost" download>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14"/></svg>
+            Download Résumé
+          </a>
+        </div>
+
+        <div class="hero-social">
+          <a href="https://github.com/alexrivera" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.53-1.33-1.29-1.69-1.29-1.69-1.05-.72.08-.7.08-.7 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.77.11 3.06.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.67.8.56A10.52 10.52 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+          </a>
+          <a href="https://linkedin.com/in/alexrivera" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.03-1.85-3.03-1.85 0-2.14 1.45-2.14 2.94v5.66H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>
+          </a>
+          <a href="mailto:alex.rivera@email.com" aria-label="Email">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z" opacity="0"/><path d="M3 6l9 7 9-7M3 6v12h18V6M3 6h18"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="code-card">
+          <pre><code><span class="c-key">const</span> <span class="c-var">developer</span> = {
+  <span class="c-prop">name</span>: <span class="c-str">'Alex Rivera'</span>,
+  <span class="c-prop">role</span>: <span class="c-str">'Full-Stack Dev'</span>,
+  <span class="c-prop">stack</span>: [<span class="c-str">'React'</span>, <span class="c-str">'Node'</span>,
+    <span class="c-str">'Python'</span>, <span class="c-str">'PostgreSQL'</span>],
+  <span class="c-prop">loves</span>: <span class="c-str">'clean code ✦ good UX'</span>,
+  <span class="c-prop">available</span>: <span class="c-bool">true</span>,
+};</code></pre>
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-cue" aria-label="Scroll to about section">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+    </a>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about" class="section reveal">
+    <div class="container">
+      <p class="section-label">01 — about.tsx</p>
+      <h2 class="section-title">About Me</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>I'm a final-year Computer Science student who likes building things
+             end-to-end — from database schema to pixel-perfect UI. Over the last
+             two years I've shipped side projects, contributed to open source, and
+             interned on a small product team, which taught me that good software
+             is as much about communication as it is about code.</p>
+          <p>Outside of coursework I mentor first-year students in a campus coding
+             club, write short technical notes on things I learn, and I'm slowly
+             working through a personal goal of contributing to one new open-source
+             project every semester.</p>
+          <div class="about-facts">
+            <div class="fact"><span class="fact-num">12+</span><span class="fact-label">Projects shipped</span></div>
+            <div class="fact"><span class="fact-num">6</span><span class="fact-label">Hackathons</span></div>
+            <div class="fact"><span class="fact-num">3</span><span class="fact-label">Certifications</span></div>
+            <div class="fact"><span class="fact-num">1</span><span class="fact-label">Internship</span></div>
+          </div>
+        </div>
+        <div class="about-photo">
+          <div class="photo-frame">
+            <div class="photo-placeholder">AR</div>
+          </div>
+          <p class="photo-caption">// replace with your photo<br>/assets/profile.jpg</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section id="skills" class="section reveal">
+    <div class="container">
+      <p class="section-label">02 — skills.json</p>
+      <h2 class="section-title">Technical Skills</h2>
+
+      <div class="skills-grid" id="skillsGrid">
+        <!-- filled by JS from SKILLS data, static fallback below for no-js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section id="projects" class="section reveal">
+    <div class="container">
+      <p class="section-label">03 — projects.md</p>
+      <h2 class="section-title">Projects</h2>
+      <p class="section-sub">A selection of things I've built. Filter by technology.</p>
+
+      <div class="filter-bar" id="filterBar">
+        <button class="filter-chip active" data-filter="all">All</button>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid"></div>
+    </div>
+  </section>
+
+  <!-- ============ EDUCATION ============ -->
+  <section id="education" class="section reveal">
+    <div class="container">
+      <p class="section-label">04 — education.yml</p>
+      <h2 class="section-title">Education</h2>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2022 — 2026</span>
+            <h3>B.Tech in Computer Science &amp; Engineering</h3>
+            <p>Vasavi College of Engineering, Hyderabad — CGPA 8.7 / 10</p>
+            <p class="timeline-note">Relevant coursework: Data Structures &amp; Algorithms, Operating
+              Systems, Database Systems, Computer Networks, Machine Learning.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2020 — 2022</span>
+            <h3>Higher Secondary Education (MPC)</h3>
+            <p>Sri Chaitanya Junior College — 96.4%</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CERTIFICATIONS ============ -->
+  <section id="certifications" class="section reveal">
+    <div class="container">
+      <p class="section-label">05 — certs.log</p>
+      <h2 class="section-title">Certifications</h2>
+
+      <div class="certs-grid" id="certsGrid"></div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="section reveal">
+    <div class="container contact-grid">
+      <div class="contact-intro">
+        <p class="section-label">06 — contact.sh</p>
+        <h2 class="section-title">Let's Talk</h2>
+        <p class="section-sub">Have a role, project, or just want to say hi?
+          My inbox is open.</p>
+
+        <ul class="contact-list">
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6l9 7 9-7M3 6v12h18V6M3 6h18"/></svg>
+            <a href="mailto:alex.rivera@email.com">alex.rivera@email.com</a>
+          </li>
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.98.36 1.94.68 2.86a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.22-1.25a2 2 0 0 1 2.11-.45c.92.32 1.88.55 2.86.68A2 2 0 0 1 22 16.92Z"/></svg>
+            <a href="tel:+911234567890">+91 12345 67890</a>
+          </li>
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.53-1.33-1.29-1.69-1.29-1.69-1.05-.72.08-.7.08-.7 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.77.11 3.06.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.67.8.56A10.52 10.52 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+            <a href="https://github.com/alexrivera" target="_blank" rel="noopener">github.com/alexrivera</a>
+          </li>
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.03-1.85-3.03-1.85 0-2.14 1.45-2.14 2.94v5.66H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>
+            <a href="https://linkedin.com/in/alexrivera" target="_blank" rel="noopener">linkedin.com/in/alexrivera</a>
+          </li>
+        </ul>
+      </div>
+
+      <form class="contact-form" id="contactForm" action="https://formspree.io/f/your-form-id" method="POST">
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required>
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="What's on your mind?" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">
+          <span id="submitLabel">Send Message</span>
+        </button>
+        <p class="form-status" id="formStatus" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <p>designed &amp; built by Alex Rivera · <span id="year"></span></p>
+    <p class="footer-tag">// deployed on GitHub Pages</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
